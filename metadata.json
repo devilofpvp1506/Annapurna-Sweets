@@ -1,0 +1,5 @@
+{
+  "name": "Annapurna Sweets",
+  "description": "Premium luxury Indian sweets ecommerce platform celebrating traditional legacy and authentic taste.",
+  "requestFramePermissions": ["geolocation"]
+}
